@@ -1,0 +1,11 @@
+{
+  "name": "hbr2-agents-rebar",
+  "displayName": "HBR2 Agents Rebar (Revit 2027 Pipeline v2.1)",
+  "version": "2.1.0",
+  "description": "Contract-driven multi-agent toolkit & Antigravity plugin for Autodesk Revit 2027 pierhead rebar automation: universal DXF/BBS/BBD extraction, Native Rebar Set & Varying Set C# executor, 135-deg hooks, and hard QA validation.",
+  "suggestedPrompts": [
+    "Ekstrak BBS & BBD DXF pierhead lalu buat SPEC_BBD.json untuk validasi",
+    "Bangun tulangan pierhead per batch memakai rebar_universal_exec_v21 (Native Rebar Set + Hook 135°)",
+    "Jalankan validate_v21.py pada hasil read-back Revit sebelum commit atau lapor selesai"
+  ]
+}

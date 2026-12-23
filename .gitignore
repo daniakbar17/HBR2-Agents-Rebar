@@ -1,0 +1,25 @@
+# Project data & CAD/BIM binaries (NEVER commit!)
+work/
+reports/
+*.rvt
+*.rfa
+*.dxf
+*.dwg
+*.xlsx
+*.xls
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.env
+*.log
